@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { prisma } from "@/app/db"; // 👈 先ほど作った安全なdb.tsから読み込みます
+import { prisma } from "../../db"; // 👈 先ほど作った安全なdb.tsから読み込みます
 // ① ツイートの一覧を取得する処理（GET）
 export async function GET() {
  try {
